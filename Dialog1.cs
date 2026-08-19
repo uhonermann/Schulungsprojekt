@@ -6,7 +6,7 @@ namespace SchulungsprojektGit
     {
         public Dialog1()
         {
-            Text = "Text für den ersten Dialog erste Änderung UH1 Changes";
+            Text = "Text für den ersten Dialog erste Änderung UH1 Changes another";
 
             Label lblText = new Label
             {
